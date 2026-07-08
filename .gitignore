@@ -1,0 +1,19 @@
+# Build output
+target/
+**/target/
+
+# Runtime/generated files
+logs/
+*.log
+hs_err_pid*.log
+replay_pid*.log
+
+# Local IDE/system files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Generated JWT keys
+infra/keys/*.pem

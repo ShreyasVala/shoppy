@@ -1,0 +1,24 @@
+server:
+  port: 8081
+spring:
+  application:
+    name: user-service
+  datasource:
+    url: jdbc:postgresql://localhost:55432/users_db
+    username: shoppy
+    password: shoppy
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+shoppy:
+  keys:
+    private: file:../../infra/keys/private.pem
+    public: file:../../infra/keys/public.pem
+  jwt:
+    expiry-minutes: 60
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,prometheus
